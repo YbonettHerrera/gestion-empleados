@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Gestión de Empleados - SENA</title>
+  <base href="/" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+  <!-- Materialize CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css"
+    integrity="sha512-UJxZcY0JpP4p2jCwqY7xV5WqT0tq2l6gZzN3v3kz9c7wWm2H6b8j0Qq8mQYb+YbYx9Q7v4p0pC2Z7v0qg6Qe1A=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+
+<body>
+  <!-- Aquí Angular renderiza toda la app -->
+  <app-root></app-root>
+
+  <!-- Materialize JS (requiere para componentes como modal, sidenav, etc.) -->
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"
+    integrity="sha512-C2Kq3nH0qv1o0h7wq1y0eZk0lC7l1QYq9zv0eR8zjXq1uQh1VgH8z0l7z1d9zq0n0S2oGqz7b0X3z5e2Q0o0w=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  ></script>
+
+  <!-- Inicialización opcional de Materialize (si usas modals/select/sidenav) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Inicializa TODO lo que encuentre (select, modal, sidenav, etc.)
+      if (window.M) {
+        M.AutoInit();
+      }
+    });
+  </script>
+</body>
+</html>
